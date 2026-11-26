@@ -1,2 +1,3 @@
-# anpro-studio
-I build custom, minimalist, and fully responsive websites. Clean, modern front-end development for smooth user experiences.
+### Image Credits
+
+All photos in this project were taken by me.

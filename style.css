@@ -27,7 +27,7 @@
 
     /* Layout & Motion */
     --radius-sm: 0.5rem;
-    --radius-md: 0.875;
+    --radius-md: 0.875rem;
     --radius-lg: 1.25rem;
     --shadow-sm: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
     --transition-base: all 0.25s ease;

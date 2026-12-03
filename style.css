@@ -200,3 +200,70 @@ header nav ul [aria-current="page"] {
     color: var(--color-accent);
     font-weight: 700;
 }
+
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+.hero {
+    padding-block: 4.5rem 5.5rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.hero .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 3.5rem;
+}
+
+.hero-content {
+    flex: 1 1 25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+}
+
+.hero-offer {
+    flex: 1 1 25rem;
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-title {
+    font-size: clamp(2.1rem, 4.5vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin: 0;
+}
+
+.hero-subtitle {
+    color: var(--color-text-secondary);
+    font-size: 1.125rem;
+    max-width: 44ch;
+    margin: 0 0 0.5rem;
+}
+
+.hero-offer-badge {
+    display: block;
+    position: absolute;
+    bottom: 1rem;
+    left: 2rem;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 0.55rem 1.15rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+}

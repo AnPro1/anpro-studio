@@ -430,7 +430,7 @@ footer .container {
 .works-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit,
-    minmax(min(100%, 18.75rem) 1fr));
+    minmax(min(100%, 18.75rem), 1fr));
     gap: 2rem;
 }
 

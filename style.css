@@ -464,6 +464,7 @@ footer .container {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    border-top: 1px solid var(--color-border);
 }
 
 .work-body h2 {

@@ -644,7 +644,6 @@ footer .container {
 .form-group textarea:focus {
     outline: none;
     border-color: var(--color-accent);
-    box-shadow: 0 0 0 3px var(--color-bg-accent-soft);
 }
 
 .form-group textarea {
@@ -662,14 +661,6 @@ footer .container {
     clip-path: inset(50%);
     white-space: nowrap;
     border: 0;
-}
-
-.form-group input:focus-visible,
-.form-group textarea:focus-visible {
-    outline: 3px solid var(--color-focus);
-    outline-offset: 2px;
-    border-color: var(--color-accent);
-    box-shadow: 0 0 0 3px var(--color-bg-accent-soft);
 }
 
 .honeypot {
